@@ -1,0 +1,123 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #151525;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    color: #00e5ff;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+#game button{
+    background-color: #292944;
+    color: white;
+    border: 2px solid #00e5ff;
+    padding: 15px 25px;
+    font-size: 20p;
+    border-radius: 15px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}#game button:hover{
+    background-color: #00e5ff;
+    color: #151525;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00e5ff;
+}
+#result{
+    background-color: #22223a;
+    color: #00e5ff;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    max-width: 500px;
+    box-shadow: 0 0 15px #00e5ff33;
+}
+#score{
+    background-color: #292944;
+    color: white;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 12px;
+    font-size: 20px;
+    max-width: 400px;
+}
+#choices{
+    color: #bbbbdd;
+    font-size: 18px;
+    margin: 20px;
+}
+#round{
+    color: #00e5ff;
+    font-size: 18px;
+    margin: 15px;
+}
+#reset{
+    background-color: #ff4081;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 12px;
+    margin: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#reset:hover{
+    background-color: #ff79a8;
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #ff4081;
+}
+@media (max-width:600px){
+    body{
+        padding: 10px;
+    }
+    h1{
+        font-size: 26px;
+    }
+    #game{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #game button{
+        width: 90%;
+        max-width: 300px;
+        font-size: 18px;
+        padding: 15px;
+        margin: 8px;
+    }
+    #result{
+        width: 100%;
+        font-size: 20px;
+        padding: 15px;
+    }
+    #score{
+        width: 100%;
+        font-size: 16px;
+        padding: 12px;
+    }
+    #choices{
+        /* width: 100%; */
+        font-size: 15px;
+        margin: 10px 0;
+    }
+    #round{
+        font-size: 16px;
+    }
+    #reset{
+        width: 90%;
+        max-width: 300px;
+        font-size: 17px;
+        padding: 14px;
+        margin: 15px auto;
+    }
+}
